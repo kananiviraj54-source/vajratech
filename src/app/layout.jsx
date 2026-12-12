@@ -31,6 +31,7 @@ const schema = {
   "@type": "ProfessionalService",
   "@id": `${company.url}/#organization`,
   name: company.name,
+  alternateName: ["Vajra Tech Labs", "VajraTech"],
   foundingDate: "2021",
   email: company.email,
   url: company.url,
@@ -66,7 +67,15 @@ export default function RootLayout({ children }) {
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify(schema).replace(/</g, "\u003c"),
+            __html: JSON.stringify([schema, {
+              "@context": "https://schema.org",
+              "@type": "WebSite",
+              "@id": `${company.url}/#website`,
+              url: `${company.url}/`,
+              name: company.name,
+              alternateName: schema.alternateName,
+              publisher: { "@id": schema["@id"] },
+            }]).replace(/</g, "\\u003c"),
           }}
         />
       </body>
