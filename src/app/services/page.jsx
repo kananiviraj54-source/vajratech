@@ -11,8 +11,8 @@ export default function Services() {
     <>
       <PageHero
         eyebrow="OUR EXPERTISE"
-        title="Build better. Connect smarter. Grow with purpose."
-        description="From a useful first product to the systems and campaigns behind your next stage of growth, explore the expertise we can bring to your project."
+        title="Technology and growth services, shaped around your business."
+        description="Bring us a product idea, a workflow that needs fixing, or a goal to reach more customers. We’ll help define the right scope and deliver the digital work to move it forward."
       />
       <section className="container section">
         <ServiceExplorer />
@@ -21,27 +21,28 @@ export default function Services() {
         <div className="container section">
           <div className="section-heading">
             <div>
-              <p className="eyebrow">A CLEAR SCOPE FROM THE START</p>
-              <h2>Know what comes next.</h2>
+              <p className="eyebrow">A PRACTICAL WAY TO WORK TOGETHER</p>
+              <h2>Clear steps. Useful progress.</h2>
             </div>
             <p>
-              Before work begins, we agree on the requirements, deliverables,
-              responsibilities, and a practical way to measure progress.
+              The exact plan depends on your project. We keep the work visible,
+              agree on what success means, and make decisions with your team at
+              each important step.
             </p>
           </div>
           <div className="value-grid" style={{ marginTop: 0 }}>
             {[
               [
-                "Discovery & priorities",
-                "We understand your users, existing systems, and constraints, then identify what should come first.",
+                "01 · Understand",
+                "We learn about your users, goals, existing tools, and constraints. Then we agree on the most valuable problem to solve first.",
               ],
               [
-                "Delivery & review",
-                "We plan milestones and reviews so you can see the work and give feedback as it develops.",
+                "02 · Plan and build",
+                "We define the scope, milestones, and review points, then develop in manageable stages with your feedback along the way.",
               ],
               [
-                "Launch & ongoing care",
-                "Deployment, handover, maintenance, or campaign management are defined around your project’s needs.",
+                "03 · Launch and improve",
+                "We prepare the launch, hand over what your team needs, and can continue with maintenance, optimization, or campaign support.",
               ],
             ].map(([t, d]) => (
               <article className="value-card" key={t}>

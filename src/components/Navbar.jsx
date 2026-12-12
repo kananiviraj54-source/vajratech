@@ -5,11 +5,11 @@ import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { Menu, X, ArrowUpRight } from "lucide-react";
 const links = [
+  ["Home", "/"],
   ["About", "/about"],
   ["Services", "/services"],
   ["Industries", "/industries"],
   ["Solutions", "/solutions"],
-  ["Technologies", "/technologies"],
   ["Careers", "/careers"],
 ];
 export default function Navbar() {

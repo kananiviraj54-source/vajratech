@@ -1,5 +1,5 @@
 import { Layers, Route, UsersRound } from "lucide-react";
-import { PageHero } from "@/components/Marketing";
+import { PageHero, CTA } from "@/components/Marketing";
 import IndustryExplorer from "@/components/IndustryExplorer";
 import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata(
@@ -92,6 +92,7 @@ export default function Industries() {
           </div>
         </div>
       </section>
+      <CTA />
     </>
   );
 }

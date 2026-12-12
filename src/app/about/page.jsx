@@ -1,6 +1,11 @@
 import Link from "next/link";
 import { ArrowUpRight, BrainCircuit, Wrench, Handshake } from "lucide-react";
 import { PageHero, CTA } from "@/components/Marketing";
+import TechShowcase3D from "@/components/TechShowcase3D";
+import {
+  ProfileStatsBar,
+  ProfilePresenceAndStandards,
+} from "@/components/AboutProfileSections";
 import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata(
   "About Us — Building Since 2021",
@@ -15,6 +20,7 @@ export default function About() {
         title="Curious minds. Practical builders."
         description="Since 2021, we’ve been helping turn business ideas and everyday challenges into useful technology. We believe the best solutions begin with understanding the people who use them."
       />
+      <ProfileStatsBar />
       <section className="container section about-story">
         <div className="since-panel">
           <span>OUR JOURNEY STARTED IN</span>
@@ -138,6 +144,8 @@ export default function About() {
           ))}
         </div>
       </section>
+      <ProfilePresenceAndStandards />
+      <TechShowcase3D />
       <CTA />
     </>
   );

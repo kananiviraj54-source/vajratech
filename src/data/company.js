@@ -24,19 +24,20 @@ export const locations = [
     id: "india",
     label: "Surat, India",
     lines: [
-      "65 BhaktiNandan Society, Sector-2",
-      "Mota Varachha, Surat",
-      "Gujarat 394101, India",
+      "Silver Business Point, Digital Valley",
+      "3042, VIP Cir, Mota Varachha",
+      "Surat, Gujarat 394101, India",
     ],
     phone: "+91 94298 25879",
     telephone: "+919429825879",
-    streetAddress: "65 BhaktiNandan Society, Sector-2, Mota Varachha",
+    streetAddress:
+      "Silver Business Point, Digital Valley, 3042, VIP Cir, Mota Varachha",
     city: "Surat",
     region: "Gujarat",
     postalCode: "394101",
     country: "IN",
     mapQuery:
-      "65 BhaktiNandan Society, Sector-2, Mota Varachha, Surat, Gujarat 394101",
+      "Silver Business Point, Digital Valley, 3042, VIP Cir, Mota Varachha, Surat, Gujarat 394101",
   },
 ];
 export const services = [

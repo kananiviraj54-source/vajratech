@@ -31,7 +31,7 @@ export default function Footer() {
             ["About us", "/about"],
             ["Industries", "/industries"],
             ["Solutions", "/solutions"],
-            ["Technologies", "/technologies"],
+            ["Technologies", "/about#technologies"],
             ["Engagement models", "/pricing"],
             ["Careers", "/careers"],
           ].map(([l, h]) => (

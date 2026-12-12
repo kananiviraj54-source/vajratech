@@ -2,75 +2,35 @@ import Link from "next/link";
 import {
   ArrowUpRight,
   Code2,
-  BrainCircuit,
-  Figma,
-  Cloud,
-  Megaphone,
-  ShieldCheck,
+  BriefcaseBusiness,
   ArrowDown,
 } from "lucide-react";
 import { PageHero } from "@/components/Marketing";
 import { company } from "@/data/company";
 import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata(
-  "Careers — Build Your Next Chapter",
-  "Explore career paths at VajraTech Labs in software engineering, AI, design, cloud, testing, and digital marketing. Introduce yourself to our team.",
+  "Careers — Website Development & Sales Internships",
+  "Explore Website Development Intern and Sales Intern opportunities at VajraTech Labs. Introduce yourself to our team.",
   "/careers",
 );
 const paths = [
   {
-    title: "Software engineering",
+    title: "Website Development Intern",
     icon: Code2,
     description:
-      "Build web applications, mobile experiences, APIs, and tools that solve everyday business problems.",
-    skills: ["Frontend & backend", "Mobile development", "API integrations"],
+      "Work alongside our engineering team to build responsive websites, landing pages, and modern web interfaces for real business projects.",
+    skills: ["HTML, CSS & JavaScript", "React / Next.js", "Responsive UI"],
     detail:
-      "Share a repository or project you can explain: the problem, your contribution, and the decisions you made.",
+      "Share a GitHub repository, live demo, or personal/college web project you built, and explain the parts you worked on.",
   },
   {
-    title: "AI & data",
-    icon: BrainCircuit,
+    title: "Sales Intern",
+    icon: BriefcaseBusiness,
     description:
-      "Explore useful AI applications, local model workflows, retrieval systems, and business data tools.",
-    skills: ["Python & data", "Local AI & RAG", "Model evaluation"],
+      "Support client outreach, lead research, discovery call coordination, and follow-ups for our web, software, and digital growth services.",
+    skills: ["Lead research & outreach", "Client communication", "CRM & follow-ups"],
     detail:
-      "Show how you evaluate an AI workflow, handle data, and judge whether its output is useful.",
-  },
-  {
-    title: "Product & UI/UX design",
-    icon: Figma,
-    description:
-      "Turn user needs and complex workflows into clear, accessible digital experiences.",
-    skills: ["User research", "Prototyping", "Design systems"],
-    detail:
-      "Include a portfolio case study that explains the user need, your process, and the reasoning behind the final design.",
-  },
-  {
-    title: "Cloud & DevOps",
-    icon: Cloud,
-    description:
-      "Work on deployment workflows, infrastructure, monitoring, and the foundations of reliable applications.",
-    skills: ["Cloud platforms", "CI/CD & containers", "Observability"],
-    detail:
-      "Tell us about an environment or deployment workflow you built, including how you tested and documented it.",
-  },
-  {
-    title: "Digital marketing & growth",
-    icon: Megaphone,
-    description:
-      "Connect SEO, useful content, social campaigns, and reporting with real business objectives.",
-    skills: ["SEO & content", "Social media ads", "Campaign analytics"],
-    detail:
-      "Share a content, SEO, or campaign example, what you contributed, and how you assessed the results.",
-  },
-  {
-    title: "Quality & testing",
-    icon: ShieldCheck,
-    description:
-      "Help teams deliver better products through thoughtful testing of user journeys, APIs, and releases.",
-    skills: ["Test planning", "Automation", "Accessibility"],
-    detail:
-      "Include a test plan, automation example, or a clear account of how you investigated a difficult issue.",
+      "Tell us about your interest in technology sales, any outreach or communication experience, and your availability.",
   },
 ];
 function introductionLink(area) {
@@ -98,7 +58,7 @@ export default function Careers() {
             what they create.
           </p>
           <a className="text-link" href="#career-paths">
-            Explore career paths <ArrowDown size={16} />
+            Explore internships <ArrowDown size={16} />
           </a>
         </div>
         <div className="career-note">
@@ -118,15 +78,15 @@ export default function Careers() {
         <div className="container section">
           <div className="section-heading">
             <div>
-              <p className="eyebrow">EXPLORE YOUR DIRECTION</p>
-              <h2>Where could you contribute?</h2>
+              <p className="eyebrow">INTERNSHIP OPPORTUNITIES</p>
+              <h2>Open intern roles.</h2>
             </div>
             <p>
-              These are areas of work, rather than advertised vacancies. Contact
-              us to confirm current openings and role requirements.
+              We are currently welcoming applications for Website Development
+              and Sales interns. Introduce yourself below to get started.
             </p>
           </div>
-          <div className="career-path-grid">
+          <div className="career-path-grid !grid-cols-1 md:!grid-cols-2">
             {paths.map((path) => {
               const Icon = path.icon;
               return (

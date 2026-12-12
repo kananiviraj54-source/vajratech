@@ -6,7 +6,6 @@ export default function sitemap() {
     "/services",
     "/industries",
     "/solutions",
-    "/technologies",
     "/pricing",
     "/contact",
     "/careers",
