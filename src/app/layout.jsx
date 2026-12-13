@@ -42,7 +42,7 @@ const schema = {
   address: locations.map((location) => ({
     "@type": "PostalAddress",
     streetAddress: location.streetAddress,
-    addressLocality: location.city,
+    addressLocality: location.city, 
     addressRegion: location.region,
     postalCode: location.postalCode,
     addressCountry: location.country,
