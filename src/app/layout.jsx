@@ -2,7 +2,7 @@ import { Inter } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import { company, locations } from "@/data/company";
+import { company, locations, services } from "@/data/company";
 const inter = Inter({
   subsets: ["latin"],
   variable: "--font-inter",
@@ -31,7 +31,22 @@ const schema = {
   "@type": "ProfessionalService",
   "@id": `${company.url}/#organization`,
   name: company.name,
-  alternateName: ["Vajra Tech Labs", "VajraTech"],
+  alternateName: ["Vajra Tech Labs", "VajraTech", "Vajratech Labs"],
+  areaServed: ["India", "United States"],
+  knowsAbout: services.map((service) => service.title),
+  hasOfferCatalog: {
+    "@type": "OfferCatalog",
+    name: "Technology and digital marketing services",
+    itemListElement: services.map((service) => ({
+      "@type": "Offer",
+      itemOffered: {
+        "@type": "Service",
+        name: service.title,
+        url: `${company.url}/services#${service.id}`,
+        provider: { "@id": `${company.url}/#organization` },
+      },
+    })),
+  },
   foundingDate: "2021",
   email: company.email,
   url: company.url,

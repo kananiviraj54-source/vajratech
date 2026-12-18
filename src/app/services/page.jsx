@@ -1,4 +1,5 @@
 import ServiceExplorer from "@/components/ServiceExplorer";
+import ServiceAnswers from "@/components/ServiceAnswers";
 import { PageHero } from "@/components/Marketing";
 import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata(
@@ -17,6 +18,7 @@ export default function Services() {
       <section className="container section">
         <ServiceExplorer />
       </section>
+      <ServiceAnswers />
       <section className="service-scope-section">
         <div className="container section">
           <div className="section-heading">

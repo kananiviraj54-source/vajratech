@@ -13,7 +13,7 @@ import BuildJourney from "@/components/BuildJourney";
 import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata(
   "Digital Products, Software & AI Development",
-  "VajraTech Labs builds websites, custom software, AI solutions, UI/UX experiences, and cloud platforms for growing businesses.",
+  "VajraTech Labs builds custom software, websites, local AI, and cloud solutions. Connect with our team in Surat, India and Los Angeles, USA.",
   "/",
 );
 export default function Home() {
