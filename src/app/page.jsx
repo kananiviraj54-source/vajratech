@@ -12,7 +12,7 @@ import BuildJourney from "@/components/BuildJourney";
 
 import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata(
-  "Digital Products, Software & AI Development",
+  "Web & Software Development Company in Surat",
   "VajraTech Labs builds custom software, websites, local AI, and cloud solutions. Connect with our team in Surat, India and Los Angeles, USA.",
   "/",
 );
@@ -23,7 +23,7 @@ export default function Home() {
         <div className="container hero-grid">
           <div className="hero-copy">
             <p className="eyebrow">
-              <span className="status-dot" /> YOUR IDEAS. OUR ENGINEERING.
+              <span className="status-dot" /> VAJRATECH LABS · SOFTWARE & AI DEVELOPMENT
             </p>
             <h1>
               Big ideas.
@@ -33,9 +33,9 @@ export default function Home() {
               <em>Real impact.</em>
             </h1>
             <p className="hero-description">
-              Custom software, local AI, and digital products shaped around your
-              business. From the first clear plan to a useful product in your
-              team’s hands.
+              VajraTech Labs builds custom software, websites, and local AI
+              solutions around your business. Work with our team in Surat,
+              India and Los Angeles, USA, from the first plan to launch.
             </p>
             <div className="hero-actions">
               <Link href="/contact" className="button">

@@ -17,8 +17,8 @@ export default function About() {
     <>
       <PageHero
         eyebrow="ABOUT VAJRATECH LABS / SINCE 2021"
-        title="Curious minds. Practical builders."
-        description="Since 2021, we’ve been helping turn business ideas and everyday challenges into useful technology. We believe the best solutions begin with understanding the people who use them."
+        title="VajraTech Labs. Building useful software since 2021."
+        description="VajraTech Labs is a software and digital services company with locations in Surat, India and Los Angeles, USA. Since 2021, we’ve helped turn business ideas and everyday challenges into custom software, websites, and AI solutions."
       />
       <ProfileStatsBar />
       <section className="container section about-story">
