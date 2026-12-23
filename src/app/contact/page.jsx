@@ -4,7 +4,7 @@ import ContactForm from "@/components/ContactForm";
 import { company, locations, services } from "@/data/company";
 import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata(
-  "Contact Us — Let’s Build Something",
+  "Contact Our Surat & Los Angeles Development Team",
   "Talk to VajraTech Labs about your website, software, AI, design, or cloud project. Contact our Los Angeles or Surat team: +1 (747) 786-4762 or +91 94298 25879.",
   "/contact",
 );

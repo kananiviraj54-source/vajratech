@@ -9,11 +9,12 @@ import {
   BrainCircuit,
 } from "lucide-react";
 import BuildJourney from "@/components/BuildJourney";
+import { locations } from "@/data/company";
 
 import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata(
   "Web & Software Development Company in Surat",
-  "VajraTech Labs builds custom software, websites, local AI, and cloud solutions. Connect with our team in Surat, India and Los Angeles, USA.",
+  "Need a website or custom business software? VajraTech Labs in Surat builds responsive websites, web apps, and AI solutions. Discuss your project with our team.",
   "/",
 );
 export default function Home() {
@@ -26,11 +27,11 @@ export default function Home() {
               <span className="status-dot" /> VAJRATECH LABS · SOFTWARE & AI DEVELOPMENT
             </p>
             <h1>
-              Big ideas.
+              Web development.
               <br />
-              Intelligent solutions.
+              Custom software.
               <br />
-              <em>Real impact.</em>
+              <em>Built in Surat.</em>
             </h1>
             <p className="hero-description">
               VajraTech Labs builds custom software, websites, and local AI
@@ -39,7 +40,7 @@ export default function Home() {
             </p>
             <div className="hero-actions">
               <Link href="/contact" className="button">
-                Build with us <ArrowUpRight size={18} />
+                Discuss your project <ArrowUpRight size={18} />
               </Link>
               <Link href="#build-process" className="simple-link">
                 See how we build <ArrowRight size={17} />
@@ -260,6 +261,26 @@ export default function Home() {
             </div>
           ))}
         </div>
+      </section>
+      <section className="container section" aria-labelledby="surat-team">
+        <div className="section-heading">
+          <div>
+            <p className="eyebrow">LET’S PLAN YOUR PROJECT</p>
+            <h2 id="surat-team">Your software company in Surat.</h2>
+          </div>
+          <p>Tell us what your business needs to do, who will use the product, and which tools it needs to connect with. We’ll review the requirements with you and agree on the scope before development begins.</p>
+        </div>
+        {locations.filter((location) => location.id === "india").map((location) => (
+          <div className="value-card" key={location.id}>
+            <h3>Talk to our Mota Varachha team</h3>
+            <address style={{ fontStyle: "normal" }}>
+              {location.lines.map((line) => <div key={line}>{line}</div>)}
+            </address>
+            <p><a href={`tel:${location.telephone}`}>{location.phone}</a></p>
+            <Link href="/contact" className="button">Request a project estimate <ArrowUpRight size={18} /></Link>
+          </div>
+        ))}
+        <p>Explore our <Link href="/services#web">web development services</Link> and <Link href="/services#software">custom software development services</Link>, or <Link href="/about">learn about VajraTech Labs</Link>.</p>
       </section>
     </>
   );
