@@ -1,36 +1,31 @@
 # VajraTech Labs
 
-> Custom Software, Web, Mobile, AI/ML, Local AI, Cloud & SEO/GEO/AEO Company headquartered in Los Angeles, California (USA) with an engineering hub in Surat, Gujarat (India). Building practical business technology since 2021.
+> AI development, web development, and custom software for businesses. Founded in 2021, with locations in Surat, India and Los Angeles, United States.
 
-## Overview
-VajraTech Labs is a US-focused custom software development, web engineering, and AI/ML solutions company operating out of **Los Angeles, California (United States)** and **Surat, Gujarat (India)**. We partner with startups, SMEs, and enterprises across the United States and India to build Next.js web applications, custom ERP/CRM systems, private/local AI RAG assistants, cloud infrastructure, and search/answer-engine growth (SEO, GEO, AEO).
+## Company
+VajraTech Labs develops websites, web applications, mobile apps, business software, and AI solutions. Project scope, integrations, deployment requirements, and estimates are discussed with the customer before implementation.
 
-## Offices & Contact (USA Primary, India Hub)
-- **Los Angeles, United States (Primary Hub)**: 9700 Zelzah Ave, Los Angeles, CA 91325, United States | Phone: +1 (747) 786-4762
-- **Surat, India (Engineering Hub)**: Silver Business Point, Digital Valley, 3042, VIP Cir, Mota Varachha, Surat, Gujarat 394101, India | Phone: +91 94298 25879
-- **Email**: info@vajratechlabs.in
-- **Website**: https://www.vajratechlabs.in
+## Services
+- [AI and machine learning development](https://www.vajratechlabs.in/services): AI applications, document workflows, and business automation.
+- [Local AI and private assistants](https://www.vajratechlabs.in/solutions): Discuss internal knowledge assistants, document search, and local deployment requirements.
+- [Web development](https://www.vajratechlabs.in/services#web): Responsive business websites, e-commerce, web applications, and API integrations.
+- [Software development](https://www.vajratechlabs.in/services#software): Business portals, internal tools, dashboards, and custom workflows.
+- [All services](https://www.vajratechlabs.in/services): Mobile development, UI/UX design, cloud and DevOps, testing, SEO, and digital marketing.
 
-## Core Services (USA & Global Delivery)
-- [All Services](https://www.vajratechlabs.in/services): Full-stack engineering, AI/ML, and digital growth catalog.
-- **Custom Software Development (USA & India)**: Enterprise applications, custom ERP, CRM, and workflow automation.
-- **Web Development (Los Angeles & Surat)**: Next.js, React, high-converting corporate websites, portals, and technical SEO.
-- **AI & Machine Learning**: Predictive analytics, document automation, and production AI workflows.
-- **Local AI & Private Assistants**: Self-hosted RAG and LLM assistants using Ollama, llama.cpp, Qdrant, and FastAPI.
-- **Mobile App Development**: iOS, Android, React Native, and Flutter applications.
-- **UI/UX Design**: User research, wireframes, interactive prototypes, and design systems.
-- **Cloud & DevOps**: AWS, Microsoft Azure, Google Cloud, Docker, Kubernetes, and CI/CD automation.
-- **E-commerce Development**: Custom storefronts, Shopify, WooCommerce, and inventory/payment integrations.
-- **Data Engineering & Analytics**: Data pipelines, BI dashboards, Power BI, and Metabase.
-- **API & Systems Integration**: REST/GraphQL APIs, CRM/ERP/payment integrations.
-- **Quality Assurance & Testing**: Playwright, Cypress, automated browser & API testing.
-- **SEO, GEO & AEO Optimization**: Technical Search Engine Optimization (SEO), Generative Engine Optimization (GEO), Answer Engine Optimization (AEO), Local SEO, Google Ads, and Meta/LinkedIn advertising.
+## Website pages
+- [Home](https://www.vajratechlabs.in/)
+- [About and technologies](https://www.vajratechlabs.in/about)
+- [Industries](https://www.vajratechlabs.in/industries)
+- [Solutions](https://www.vajratechlabs.in/solutions)
+- [Engagement models](https://www.vajratechlabs.in/pricing)
+- [Work](https://www.vajratechlabs.in/work)
+- [Careers](https://www.vajratechlabs.in/careers)
+- [Contact](https://www.vajratechlabs.in/contact)
+- [Sitemap](https://www.vajratechlabs.in/sitemap.xml)
 
-## Key Pages
-- [Home](https://www.vajratechlabs.in/): Overview of custom software, AI/ML, and engineering capabilities.
-- [About & Technologies](https://www.vajratechlabs.in/about): Company story since 2021, Los Angeles & Surat hubs, engineering standards, and full technology stack.
-- [Industries](https://www.vajratechlabs.in/industries): Solutions for 18 sectors including Manufacturing, Healthcare, Fintech, Retail, Logistics, Real Estate, and SaaS Startups.
-- [Solutions](https://www.vajratechlabs.in/solutions): Custom ERP, CRM, e-commerce, private AI, and connected business systems.
-- [Engagement Models & Pricing](https://www.vajratechlabs.in/pricing): Fixed-scope, dedicated team, and ongoing support models.
-- [Careers & Internships](https://www.vajratechlabs.in/careers): Website Development Intern and Sales Intern opportunities.
-- [Contact](https://www.vajratechlabs.in/contact): Request a project consultation or estimate in the USA or India.
+## Contact
+Email: info@vajratechlabs.in
+
+Surat: Silver Business Point, Digital Valley, 3042, VIP Cir, Mota Varachha, Surat, Gujarat 394101, India. Phone: +91 94298 25879.
+
+Los Angeles: 9700 Zelzah Ave, Los Angeles, CA 91325, United States. Phone: +1 (747) 786-4762.

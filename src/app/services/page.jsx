@@ -3,7 +3,7 @@ import ServiceAnswers from "@/components/ServiceAnswers";
 import { PageHero } from "@/components/Marketing";
 import { pageMetadata, breadcrumbSchema } from "@/lib/seo";
 export const metadata = pageMetadata(
-  "Web, Software & AI Development Services",
+  "AI & Web Development Company in Surat",
   "Web development, custom software, mobile apps, AI, cloud, SEO, and social media ads from VajraTech Labs in Surat, India and Los Angeles, USA.",
   "/services",
 );
@@ -12,7 +12,7 @@ export default function Services() {
     <>
       <PageHero
         eyebrow="OUR EXPERTISE"
-        title="Custom software, web development, AI, and digital marketing services."
+        title="AI development and web development for your business."
         description="VajraTech Labs brings software development, mobile apps, local AI, UI/UX design, cloud engineering, SEO, and social media advertising together. Our team in Surat and Los Angeles helps define your scope and build around your business goals."
       />
       <section className="container section">
