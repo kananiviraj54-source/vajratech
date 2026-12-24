@@ -7,7 +7,7 @@ import {
 } from "lucide-react";
 import { PageHero } from "@/components/Marketing";
 import { company } from "@/data/company";
-import { pageMetadata } from "@/lib/seo";
+import { pageMetadata, breadcrumbSchema } from "@/lib/seo";
 export const metadata = pageMetadata(
   "Careers — Website Development & Sales Internships",
   "Explore Website Development Intern and Sales Intern opportunities at VajraTech Labs. Introduce yourself to our team.",
@@ -190,6 +190,12 @@ export default function Careers() {
           </Link>
         </div>
       </section>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(breadcrumbSchema([{ name: "Home", path: "/" }, { name: "Careers", path: "/careers" }])).replace(/</g, "\\u003c"),
+        }}
+      />
     </>
   );
 }

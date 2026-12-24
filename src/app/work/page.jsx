@@ -1,5 +1,5 @@
 import { PageHero } from "@/components/Marketing";
-import { pageMetadata } from "@/lib/seo";
+import { pageMetadata, breadcrumbSchema } from "@/lib/seo";
 export const metadata = pageMetadata(
   "Project Approach & Capabilities",
   "Explore the kinds of projects we can help you shape. These are solution examples, rather than published client case studies.",
@@ -37,6 +37,12 @@ export default function Page() {
           ))}
         </div>
       </section>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(breadcrumbSchema([{ name: "Home", path: "/" }, { name: "Work", path: "/work" }])).replace(/</g, "\\u003c"),
+        }}
+      />
     </>
   );
 }

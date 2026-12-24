@@ -10,7 +10,7 @@ import {
   Network,
 } from "lucide-react";
 import { PageHero } from "@/components/Marketing";
-import { pageMetadata } from "@/lib/seo";
+import { pageMetadata, breadcrumbSchema } from "@/lib/seo";
 export const metadata = pageMetadata(
   "Business Solutions & Workflow Automation",
   "Explore custom ERP, CRM, e-commerce, private AI, business analytics, and connected systems built around your operations.",
@@ -170,6 +170,12 @@ export default function Solutions() {
           </Link>
         </div>
       </section>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(breadcrumbSchema([{ name: "Home", path: "/" }, { name: "Solutions", path: "/solutions" }])).replace(/</g, "\\u003c"),
+        }}
+      />
     </>
   );
 }

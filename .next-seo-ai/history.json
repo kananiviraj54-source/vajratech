@@ -1,0 +1,42 @@
+[
+  {
+    "timestamp": "2026-12-23T17:32:09.829Z",
+    "score": 58,
+    "totalIssues": 23,
+    "errors": 10,
+    "warnings": 12,
+    "infos": 1,
+    "routes": [
+      "/about",
+      "/careers",
+      "/contact",
+      "/industries",
+      "/",
+      "/",
+      "/pricing",
+      "/services",
+      "/solutions",
+      "/work"
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T17:33:25.317Z",
+    "score": 68,
+    "totalIssues": 11,
+    "errors": 10,
+    "warnings": 0,
+    "infos": 1,
+    "routes": [
+      "/about",
+      "/careers",
+      "/contact",
+      "/industries",
+      "/",
+      "/",
+      "/pricing",
+      "/services",
+      "/solutions",
+      "/work"
+    ]
+  }
+]

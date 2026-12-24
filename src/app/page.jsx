@@ -11,7 +11,7 @@ import {
 import BuildJourney from "@/components/BuildJourney";
 import { locations } from "@/data/company";
 
-import { pageMetadata } from "@/lib/seo";
+import { pageMetadata, breadcrumbSchema } from "@/lib/seo";
 export const metadata = pageMetadata(
   "Web & Software Development Company in Surat",
   "Need a website or custom business software? VajraTech Labs in Surat builds responsive websites, web apps, and AI solutions. Discuss your project with our team.",
@@ -282,6 +282,12 @@ export default function Home() {
         ))}
         <p>Explore our <Link href="/services#web">web development services</Link> and <Link href="/services#software">custom software development services</Link>, or <Link href="/about">learn about VajraTech Labs</Link>.</p>
       </section>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(breadcrumbSchema([{ name: "Home", path: "/" }])).replace(/</g, "\\u003c"),
+        }}
+      />
     </>
   );
 }

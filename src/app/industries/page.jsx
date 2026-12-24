@@ -1,7 +1,7 @@
 import { Layers, Route, UsersRound } from "lucide-react";
 import { PageHero, CTA } from "@/components/Marketing";
 import IndustryExplorer from "@/components/IndustryExplorer";
-import { pageMetadata } from "@/lib/seo";
+import { pageMetadata, breadcrumbSchema } from "@/lib/seo";
 export const metadata = pageMetadata(
   "Industries We Serve — Technology for Your Sector",
   "Explore software, AI, web, mobile, and cloud solutions for 18 industries, including manufacturing, healthcare, retail, finance, logistics, and education.",
@@ -93,6 +93,12 @@ export default function Industries() {
         </div>
       </section>
       <CTA />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(breadcrumbSchema([{ name: "Home", path: "/" }, { name: "Industries", path: "/industries" }])).replace(/</g, "\\u003c"),
+        }}
+      />
     </>
   );
 }

@@ -1,7 +1,7 @@
 import ServiceExplorer from "@/components/ServiceExplorer";
 import ServiceAnswers from "@/components/ServiceAnswers";
 import { PageHero } from "@/components/Marketing";
-import { pageMetadata } from "@/lib/seo";
+import { pageMetadata, breadcrumbSchema } from "@/lib/seo";
 export const metadata = pageMetadata(
   "Web, Software & AI Development Services",
   "Web development, custom software, mobile apps, AI, cloud, SEO, and social media ads from VajraTech Labs in Surat, India and Los Angeles, USA.",
@@ -98,6 +98,12 @@ export default function Services() {
           </div>
         </div>
       </section>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(breadcrumbSchema([{ name: "Home", path: "/" }, { name: "Services", path: "/services" }])).replace(/</g, "\\u003c"),
+        }}
+      />
     </>
   );
 }

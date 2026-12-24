@@ -2,7 +2,7 @@ import { Phone, MapPin, ArrowUpRight, Mail } from "lucide-react";
 import { PageHero } from "@/components/Marketing";
 import ContactForm from "@/components/ContactForm";
 import { company, locations, services } from "@/data/company";
-import { pageMetadata } from "@/lib/seo";
+import { pageMetadata, breadcrumbSchema } from "@/lib/seo";
 export const metadata = pageMetadata(
   "Contact Our Surat & Los Angeles Development Team",
   "Talk to VajraTech Labs about your website, software, AI, design, or cloud project. Contact our Los Angeles or Surat team: +1 (747) 786-4762 or +91 94298 25879.",
@@ -80,6 +80,12 @@ export default async function Contact({ searchParams }) {
         </div>
         <ContactForm key={initialService} initialService={initialService} />
       </section>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(breadcrumbSchema([{ name: "Home", path: "/" }, { name: "Contact", path: "/contact" }])).replace(/</g, "\\u003c"),
+        }}
+      />
     </>
   );
 }

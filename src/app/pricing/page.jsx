@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Check, ArrowUpRight } from "lucide-react";
 import { PageHero } from "@/components/Marketing";
-import { pageMetadata } from "@/lib/seo";
+import { pageMetadata, breadcrumbSchema } from "@/lib/seo";
 export const metadata = pageMetadata(
   "Engagement Models & Project Estimates",
   "Understand project-based delivery, iterative product development, support engagements, and how VajraTech Labs prepares a project estimate.",
@@ -124,6 +124,12 @@ export default function Engagements() {
           ))}
         </div>
       </section>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(breadcrumbSchema([{ name: "Home", path: "/" }, { name: "Pricing", path: "/pricing" }])).replace(/</g, "\\u003c"),
+        }}
+      />
     </>
   );
 }

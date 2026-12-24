@@ -6,7 +6,7 @@ import {
   ProfileStatsBar,
   ProfilePresenceAndStandards,
 } from "@/components/AboutProfileSections";
-import { pageMetadata } from "@/lib/seo";
+import { pageMetadata, breadcrumbSchema } from "@/lib/seo";
 export const metadata = pageMetadata(
   "About Us — Building Since 2021",
   "Since 2021, VajraTech Labs has worked on custom software, local AI, everyday business tools, digital experiences, and technology solutions.",
@@ -147,6 +147,12 @@ export default function About() {
       <ProfilePresenceAndStandards />
       <TechShowcase3D />
       <CTA />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(breadcrumbSchema([{ name: "Home", path: "/" }, { name: "About", path: "/about" }])).replace(/</g, "\\u003c"),
+        }}
+      />
     </>
   );
 }
