@@ -9,7 +9,6 @@ import {
   BrainCircuit,
 } from "lucide-react";
 import BuildJourney from "@/components/BuildJourney";
-import { locations } from "@/data/company";
 
 import { pageMetadata, breadcrumbSchema } from "@/lib/seo";
 export const metadata = pageMetadata(
@@ -27,11 +26,11 @@ export default function Home() {
               <span className="status-dot" /> VAJRATECH LABS · SOFTWARE & AI DEVELOPMENT
             </p>
             <h1>
-              Web development.
+              Your next big idea.
               <br />
-              Custom software.
+              Our engineering.
               <br />
-              <em>Built in Surat.</em>
+              <em>Built to move you.</em>
             </h1>
             <p className="hero-description">
               VajraTech Labs builds custom software, websites, and local AI
@@ -262,25 +261,34 @@ export default function Home() {
           ))}
         </div>
       </section>
-      <section className="container section" aria-labelledby="surat-team">
+      <section className="container section" aria-labelledby="business-next-step">
         <div className="section-heading">
           <div>
-            <p className="eyebrow">LET’S PLAN YOUR PROJECT</p>
-            <h2 id="surat-team">Your software company in Surat.</h2>
+            <p className="eyebrow">WHAT’S NEXT FOR YOUR BUSINESS?</p>
+            <h2 id="business-next-step">Build what moves you forward.</h2>
           </div>
-          <p>Tell us what your business needs to do, who will use the product, and which tools it needs to connect with. We’ll review the requirements with you and agree on the scope before development begins.</p>
+          <p>Start with the challenge your team faces today. We’ll help turn it into a focused project with clear priorities and room to grow.</p>
         </div>
-        {locations.filter((location) => location.id === "india").map((location) => (
-          <div className="value-card" key={location.id}>
-            <h3>Talk to our Mota Varachha team</h3>
-            <address style={{ fontStyle: "normal" }}>
-              {location.lines.map((line) => <div key={line}>{line}</div>)}
-            </address>
-            <p><a href={`tel:${location.telephone}`}>{location.phone}</a></p>
-            <Link href="/contact" className="button">Request a project estimate <ArrowUpRight size={18} /></Link>
-          </div>
-        ))}
-        <p>Explore our <Link href="/services#web">web development services</Link> and <Link href="/services#software">custom software development services</Link>, or <Link href="/about">learn about VajraTech Labs</Link>.</p>
+        <div className="value-grid">
+          <article className="value-card">
+            <Layers size={28} strokeWidth={1.5} aria-hidden="true" />
+            <h3>Bring a product to life</h3>
+            <p>Shape your idea into a usable first release. Define the essential features, explore the experience, and build a website or application around your users.</p>
+            <Link href="/solutions" className="simple-link">Explore product solutions <ArrowUpRight size={17} /></Link>
+          </article>
+          <article className="value-card">
+            <Code2 size={28} strokeWidth={1.5} aria-hidden="true" />
+            <h3>Make everyday work simpler</h3>
+            <p>Connect scattered tools and replace repetitive steps with software that fits your workflow, from internal dashboards to customer portals.</p>
+            <Link href="/services#software" className="simple-link">Discover custom software <ArrowUpRight size={17} /></Link>
+          </article>
+          <article className="value-card">
+            <BrainCircuit size={28} strokeWidth={1.5} aria-hidden="true" />
+            <h3>Put your knowledge to work</h3>
+            <p>Explore AI assistants and document search for your team. We’ll assess your data, access needs, and deployment options before choosing an approach.</p>
+            <Link href="/solutions" className="simple-link">Explore AI solutions <ArrowUpRight size={17} /></Link>
+          </article>
+        </div>
       </section>
       <script
         type="application/ld+json"
