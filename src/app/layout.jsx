@@ -3,7 +3,6 @@ import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { company, locations, services } from "@/data/company";
-import { faqSchema } from "@/lib/seo";
 const inter = Inter({
   subsets: ["latin"],
   variable: "--font-inter",
@@ -134,28 +133,6 @@ const schema = {
     areaServed: location.country,
   })),
 };
-const aeoFaqSchema = faqSchema([
-  {
-    question: "What services does VajraTech Labs provide in Los Angeles, USA and Surat, India?",
-    answer:
-      "VajraTech Labs provides custom software development, web and mobile app development, AI and machine learning solutions, local/private AI RAG assistants, ERP/CRM automation, UI/UX design, Cloud & DevOps, and SEO, GEO, AEO, and digital marketing services across the United States and India.",
-  },
-  {
-    question: "Where are the VajraTech Labs offices located?",
-    answer:
-      "VajraTech Labs operates from its US hub at 9700 Zelzah Ave, Los Angeles, CA 91325, United States, and its India engineering hub at Silver Business Point, Digital Valley, 3042, VIP Cir, Mota Varachha, Surat, Gujarat 394101, India.",
-  },
-  {
-    question: "Does VajraTech Labs build private or local AI assistants for businesses?",
-    answer:
-      "Yes. VajraTech Labs builds self-hosted and local AI workflows using tools like Ollama, llama.cpp, Qdrant, and FastAPI for internal document search, RAG knowledge assistants, and workflow automation with access controls.",
-  },
-  {
-    question: "Does VajraTech Labs offer SEO, GEO, and AEO services?",
-    answer:
-      "Yes. Alongside web and software engineering, VajraTech Labs provides technical Search Engine Optimization (SEO), Generative Engine Optimization (GEO), Answer Engine Optimization (AEO), Google Ads, and social media advertising.",
-  },
-]);
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
@@ -169,7 +146,7 @@ export default function RootLayout({ children }) {
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify([schema, aeoFaqSchema, {
+            __html: JSON.stringify([schema, {
               "@context": "https://schema.org",
               "@type": "WebSite",
               "@id": `${company.url}/#website`,
