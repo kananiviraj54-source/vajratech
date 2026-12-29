@@ -3,6 +3,7 @@ import {
   ArrowUpRight,
   Code2,
   BriefcaseBusiness,
+  GraduationCap,
   ArrowDown,
 } from "lucide-react";
 import { PageHero } from "@/components/Marketing";
@@ -31,6 +32,17 @@ const paths = [
     skills: ["Lead research & outreach", "Client communication", "CRM & follow-ups"],
     detail:
       "Tell us about your interest in technology sales, any outreach or communication experience, and your availability.",
+  },
+  {
+    title: "Paid Internship Opportunity",
+    icon: GraduationCap,
+    description:
+      "Join our structured paid internship program to work on real-world projects with mentorship, practical learning, and a stipend.",
+    skills: ["Paid Stipend", "Hands-on Projects", "Mentorship"],
+    detail:
+      "Visit our internship portal to explore available tracks, program details, and submit your application directly.",
+    href: "https://internships.vajratechlabs.in/",
+    ctaLabel: "Apply for Paid Internship",
   },
 ];
 function introductionLink(area) {
@@ -86,9 +98,10 @@ export default function Careers() {
               and Sales interns. Introduce yourself below to get started.
             </p>
           </div>
-          <div className="career-path-grid !grid-cols-1 md:!grid-cols-2">
+          <div className="career-path-grid !grid-cols-1 md:!grid-cols-3">
             {paths.map((path) => {
               const Icon = path.icon;
+              const isExternal = Boolean(path.href);
               return (
                 <article className="career-path" key={path.title}>
                   <span className="service-icon">
@@ -105,8 +118,15 @@ export default function Careers() {
                     <summary>What to include in your introduction</summary>
                     <p>{path.detail}</p>
                   </details>
-                  <a className="text-link" href={introductionLink(path.title)}>
-                    Introduce yourself <ArrowUpRight size={16} />
+                  <a
+                    className="text-link"
+                    href={path.href ?? introductionLink(path.title)}
+                    {...(isExternal
+                      ? { target: "_blank", rel: "noopener noreferrer" }
+                      : {})}
+                  >
+                    {path.ctaLabel ?? "Introduce yourself"}{" "}
+                    <ArrowUpRight size={16} />
                   </a>
                 </article>
               );
